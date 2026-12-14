@@ -16,7 +16,6 @@ function views_color_scales_help($route_name, $route_match) {
   return \Drupal::service(ViewsColorScalesHooks::class)->help($route_name, $route_match);
 }
 
-
 /**
  * Implements hook_views_data_alter().
  */
